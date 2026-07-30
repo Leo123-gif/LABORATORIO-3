@@ -2,7 +2,7 @@
 public class Animal {
 
     public void sonido() {
-        System.out.println("El anicdcdmal hace un sonido.");
+        System.out.println("El animal hace un sonido.");
     }
 
 }
